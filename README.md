@@ -25,5 +25,4 @@ Most of my day-to-day production code lives in private and organization reposito
 ### Connect
 
 - **LinkedIn:** [linkedin.com/in/souzadavi](https://www.linkedin.com/in/souzadavi)
-- **Email:** souzadavi2@gmail.com
 - **Location:** Braga, Portugal (Hybrid / Remote)
